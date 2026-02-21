@@ -1,0 +1,68 @@
+/* Sfondo bianco in stile iOS */
+
+html,
+body {
+    margin: 0; /* rimuove margini predefiniti */
+    padding: 0; /* rimuove padding predefiniti */
+    height: 100%; /* permette ai figli di usare 100% */
+    width: 100%; /* permette ai figli di usare 100% */
+    box-sizing: border-box; /* evita problemi con padding */
+    font-family: 'Gloria Hallelujah', cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    box-sizing: inherit; /* assicura che tutti gli elementi ereditino box-sizing */
+}
+
+.ios-frame {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* occupa tutta l'altezza della viewport */
+    width: 100vw; /* occupa tutta la larghezza della viewport */
+    background: #f0f0f5;
+    padding: 20px;
+}
+
+.card-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    gap: 20px; /* spazio tra i cuori */
+    background: #fff; /* quadro bianco */
+    padding: 20px;
+    border-radius: 25px; /* angoli arrotondati iOS style */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* ombra leggera */
+}
+
+.row {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 10px;
+}
+
+.heart-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 10px;
+}
+
+.title {
+    width: 100%;
+    background-color: aqua;
+    color: black;
+    text-align: center;
+    border-radius: 8px;
+    text-transform: uppercase;
+}
+
+.bear {
+  width: 100%;
+}
